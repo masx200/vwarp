@@ -26,7 +26,7 @@ require (
 	github.com/noql-net/certpool v0.0.0-20250417123926-688b52c002ee
 	github.com/peterbourgon/ff/v4 v4.0.0-alpha.4
 	github.com/quic-go/quic-go v0.57.0
-	github.com/refraction-networking/utls v1.7.3
+	github.com/refraction-networking/utls v1.8.2
 	github.com/rodaine/table v1.3.0
 	github.com/sagernet/gvisor v0.0.0-20250811-sing-box-mod.1
 	github.com/sagernet/sing v0.7.13
